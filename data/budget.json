@@ -195,7 +195,7 @@
         {
           "id": "sk-1",
           "name": "หักภาษี",
-          "amount": 5000,
+          "amount": 5621,
           "categoryId": "skills",
           "paymentMethodId": "office",
           "due": "monthly",
