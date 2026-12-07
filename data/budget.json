@@ -144,7 +144,7 @@
           "amount": 1350,
           "categoryId": "subscriptions",
           "paymentMethodId": "ktb",
-          "due": "5/12",
+          "due": "",
           "note": "ก่อนสิ้นปี แจ้งยกเลิกได้เลย"
         },
         {
