@@ -249,7 +249,7 @@
         {
           "name": "Google one",
           "amount": 750,
-          "categoryId": "utilities",
+          "categoryId": "subscriptions",
           "paymentMethodId": "ktb",
           "due": "",
           "note": "",
