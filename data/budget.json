@@ -254,6 +254,15 @@
           "due": "",
           "note": "ค่าโรงอรมรายวัน",
           "id": "9752d9be-afa0-4a1b-9b60-848b27403371"
+        },
+        {
+          "name": "Gemini",
+          "amount": 750,
+          "categoryId": "utilities",
+          "paymentMethodId": "ktb",
+          "due": "",
+          "note": "",
+          "id": "b4345d8e-8c0b-4e12-b6ca-cba43aae784d"
         }
       ]
     }
