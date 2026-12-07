@@ -159,7 +159,7 @@
         {
           "id": "sb-2",
           "name": "Spotify",
-          "amount": 209,
+          "amount": 249,
           "categoryId": "subscriptions",
           "paymentMethodId": "kbank",
           "due": "monthly",
