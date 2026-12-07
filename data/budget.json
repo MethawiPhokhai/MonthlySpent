@@ -166,15 +166,6 @@
           "note": ""
         },
         {
-          "id": "sb-3",
-          "name": "Youtube",
-          "amount": 159,
-          "categoryId": "subscriptions",
-          "paymentMethodId": "kbank",
-          "due": "monthly",
-          "note": ""
-        },
-        {
           "id": "sb-4",
           "name": "iCloud",
           "amount": 35,
