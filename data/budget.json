@@ -114,7 +114,7 @@
         {
           "id": "bl-1",
           "name": "AIS มือถือ",
-          "amount": 533,
+          "amount": 427,
           "categoryId": "bills",
           "paymentMethodId": "kbank",
           "due": "monthly",
